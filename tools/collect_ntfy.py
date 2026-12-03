@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """把 ntfy 公共主题里的 WCEHB 上报行汇总进 reports/YYYYMMDD.txt。"""
+# trigger: 2026-12-03 18:07
 import datetime
 import json
 import os
